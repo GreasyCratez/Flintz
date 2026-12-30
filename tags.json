@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "flintz",
+  "kind": "effect",
+  "style": "distortion",
+  "family": "Drive",
+  "tags": [
+    "wavefolder",
+    "filter",
+    "lfo",
+    "envelope",
+    "pedal-style",
+    "circuit-bent"
+  ],
+  "clap": [
+    "audio-effect",
+    "distortion",
+    "filter",
+    "stereo"
+  ],
+  "vst3": "Fx|Distortion"
+}

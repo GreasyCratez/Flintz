@@ -1,0 +1,29 @@
+{
+  "name": "Flintz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Flnz",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "FLINTZ",
+  "knobs": [
+    { "parameter": 7, "label": "Gain" },
+    { "parameter": 3, "label": "Cutoff" },
+    { "parameter": 9, "label": "DrvFld" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 1, "label": "Mode" },
+    { "parameter": 11, "label": "Rate" },
+    { "parameter": 30, "label": "LFOCut" }
+  ],
+  "file32": "VST/flintz-arm32.so",
+  "file64": "VST/flintz-arm64.so",
+  "description": "Stereo drive, wavefolder and moving filter",
+  "author": "GreasyCratez",
+  "url": "https://greasy.wtf",
+  "license": "MIT"
+}
